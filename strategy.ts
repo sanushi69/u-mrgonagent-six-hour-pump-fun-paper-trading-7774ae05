@@ -108,7 +108,7 @@ export const DEFAULT_PARAMS: Params = {
   minNetSol: 0,
   minAge: 0,
   maxAge: 7200,
-  initialSol: 0.02,
+  initialSol: 0.01,
   stakeSol: 1.5,
   minBuySol: 0.01,
   buySlipBps: 2000,

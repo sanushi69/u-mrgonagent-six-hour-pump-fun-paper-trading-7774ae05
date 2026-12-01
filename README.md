@@ -26,7 +26,7 @@ Backtest locally against the kit's dev window with the kit's engine port:
 node tools/backtest.ts <path to the unpacked kit>
 ```
 
-Dev-window result: **+0.66 SOL net PnL, 476 fills, 133 coins, 235 round trips, 33 wins, max drawdown 0.054** (10 SOL starting capital).
+Dev-window result: **+0.73 SOL net PnL, 476 fills, 133 coins, 235 round trips, 32 wins, max drawdown 0.043** (10 SOL starting capital).
 
 ---
 
